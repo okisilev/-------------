@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дива Керамика | Премиальная плитка в Иркутске</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Кастомный курсор -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">ДИВА КЕРАМИКА</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Главная</a></li>
+                <li><a href="#catalog" class="nav-link">Каталог</a></li>
+                <li><a href="#about" class="nav-link">О нас</a></li>
+                <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                <li><a href="#contact" class="nav-link">Контакты</a></li>
+            </ul>
+            <button class="cta-nav">Заказать звонок</button>
+            <div class="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <section id="home" class="hero">
+        <div class="hero-bg-video">
+            <div class="gradient-overlay"></div>
+            <div class="noise-overlay"></div>
+        </div>
+        
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-badge">✨ Премиум качество с 2015 года</div>
+            <h1 class="hero-title">
+                <span class="title-line">Искусство</span>
+                <span class="title-line accent">керамики</span>
+                <span class="title-line">в вашем доме</span>
+            </h1>
+            <p class="hero-subtitle">Создаем пространства, которые вдохновляют. Более 500 эксклюзивных коллекций для вашего интерьера.</p>
+            
+            <div class="hero-actions">
+                <button class="btn-primary glow-effect" onclick="scrollToSection('catalog')">
+                    <span>Смотреть каталог</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+                <button class="btn-secondary" onclick="scrollToSection('contact')">
+                    <span>Получить консультацию</span>
+                </button>
+            </div>
+
+            <div class="hero-stats">
+                <div class="stat-card glass">
+                    <div class="stat-number" data-target="8">0</div>
+                    <div class="stat-label">лет опыта</div>
+                </div>
+                <div class="stat-card glass">
+                    <div class="stat-number" data-target="5000">0</div>
+                    <div class="stat-label">клиентов</div>
+                </div>
+                <div class="stat-card glass">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">коллекций</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse-scroll">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Почему мы</span>
+                <h2 class="section-title">Наши преимущества</h2>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card glass tilt-effect">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>500+ дизайнов</h3>
+                    <p>Огромная коллекция от ведущих мировых производителей керамики</p>
+                    <div class="feature-glow"></div>
+                </div>
+
+                <div class="feature-card glass tilt-effect">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </div>
+                    <h3>Гарантия качества</h3>
+                    <p>Сертифицированная продукция с гарантией до 25 лет</p>
+                    <div class="feature-glow"></div>
+                </div>
+
+                <div class="feature-card glass tilt-effect">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                    </div>
+                    <h3>Быстрая доставка</h3>
+                    <p>Доставка по Иркутску за 24 часа, по области — за 48 часов</p>
+                    <div class="feature-glow"></div>
+                </div>
+
+                <div class="feature-card glass tilt-effect">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3>Индивидуальный подход</h3>
+                    <p>Бесплатный дизайн-проект и подбор материалов под ваш бюджет</p>
+                    <div class="feature-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Каталог -->
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Коллекции</span>
+                <h2 class="section-title">Наш каталог</h2>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-filter="all">Все коллекции</button>
+                <button class="filter-tab" data-filter="wall">Для стен</button>
+                <button class="filter-tab" data-filter="floor">Для пола</button>
+                <button class="filter-tab" data-filter="decor">Декор</button>
+                <button class="filter-tab" data-filter="premium">Премиум</button>
+            </div>
+
+            <div class="products-showcase">
+                <div class="product-card premium" data-category="wall">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600" alt="Мрамор Белый">
+                        <div class="product-badge">NEW</div>
+                        <div class="product-overlay">
+                            <button class="btn-view">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Мрамор Bianco Carrara</h3>
+                        <p class="product-desc">Итальянская керамика премиум класса</p>
+                        <div class="product-footer">
+                            <span class="product-price">от 2 490 ₽/м²</span>
+                            <button class="btn-cart">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="floor">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=600" alt="Керамогранит">
+                        <div class="product-overlay">
+                            <button class="btn-view">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Керамогранит Graphite</h3>
+                        <p class="product-desc">Прочный материал для любых помещений</p>
+                        <div class="product-footer">
+                            <span class="product-price">от 1 890 ₽/м²</span>
+                            <button class="btn-cart">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card premium" data-category="decor">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=600" alt="Мозаика">
+                        <div class="product-badge">HIT</div>
+                        <div class="product-overlay">
+                            <button class="btn-view">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Мозаика Gold Luxe</h3>
+                        <p class="product-desc">Эксклюзивная мозаика с золотыми вставками</p>
+                        <div class="product-footer">
+                            <span class="product-price">от 3 990 ₽/м²</span>
+                            <button class="btn-cart">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="wall">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=600" alt="Керамика">
+                        <div class="product-overlay">
+                            <button class="btn-view">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Керамика Sand Beige</h3>
+                        <p class="product-desc">Теплые оттенки для уютного интерьера</p>
+                        <div class="product-footer">
+                            <span class="product-price">от 1 290 ₽/м²</span>
+                            <button class="btn-cart">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="floor">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600" alt="Гранит">
+                        <div class="product-overlay">
+                            <button class="btn-view">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Гранит Noir Absolute</h3>
+                        <p class="product-desc">Элегантный черный для современного стиля</p>
+                        <div class="product-footer">
+                            <span class="product-price">от 2 190 ₽/м²</span>
+                            <button class="btn-cart">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card premium" data-category="decor">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600" alt="Бордюр">
+                        <div class="product-badge">SALE</div>
+                        <div class="product-overlay">
+                            <button class="btn-view">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                                </svg>
+                                Подробнее
+                            </button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Бордюр Crystal Edge</h3>
+                        <p class="product-desc">Декоративные элементы премиум класса</p>
+                        <div class="product-footer">
+                            <span class="product-price">от 890 ₽/шт</span>
+                            <button class="btn-cart">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="catalog-cta">
+                <button class="btn-outline">
+                    Смотреть все коллекции
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="image-stack">
+                        <div class="img-layer layer-1">
+                            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600" alt="Шоурум">
+                        </div>
+                        <div class="img-layer layer-2">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" alt="Интерьер">
+                        </div>
+                    </div>
+                    <div class="experience-badge glass">
+                        <span class="exp-number">8+</span>
+                        <span class="exp-text">лет опыта</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-tag">О компании</span>
+                    <h2 class="section-title">Создаем красоту<br>с 2015 года</h2>
+                    <p class="about-text">Дива Керамика — это не просто магазин плитки. Мы создаем пространство вашей мечты, помогая воплотить самые смелые дизайнерские идеи.</p>
+                    <p class="about-text">Наша команда профессионалов подберет идеальное решение для вашего интерьера, учитывая все ваши пожелания и бюджет.</p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <div class="feature-check">✓</div>
+                            <span>Бесплатный замер и консультация</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-check">✓</div>
+                            <span>3D визуализация вашего проекта</span>
+                        </div>
+                        <div class="about-feature">
+                            <div class="feature-check">✓</div>
+                            <span>Гарантия лучшей цены в Иркутске</span>
+                        </div>
+                    </div>
+
+                    <button class="btn-primary">
+                        Узнать больше о нас
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Портфолио</span>
+                <h2 class="section-title">Наши проекты</h2>
+                <p class="section-subtitle">Реальные интерьеры наших клиентов</p>
+            </div>
+
+            <div class="gallery-masonry">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800" alt="Проект 1">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Ванная комната</h3>
+                            <p>Современный минимализм</p>
+                            <button class="btn-small">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600573472550-8090b5e0745e?w=600" alt="Проект 2">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Кухня</h3>
+                            <p>Скандинавский стиль</p>
+                            <button class="btn-small">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600" alt="Проект 3">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Прихожая</h3>
+                            <p>Лофт дизайн</p>
+                            <button class="btn-small">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item tall">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600" alt="Проект 4">
+                    <div class="gallery-overlay">
+                        <div class="overlay-content">
+                            <h3>Гостиная</h3>
+                            <p>Классический интерьер</p>
+                            <button class="btn-small">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-wrapper glass">
+                <div class="contact-info-section">
+                    <span class="section-tag light">Контакты</span>
+                    <h2 class="section-title light">Свяжитесь с нами</h2>
+                    <p class="contact-desc">Оставьте заявку и мы перезвоним вам в течение 15 минут</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Адрес шоурума</h4>
+                                <p>г. Иркутск, ул. Байкальская, 123</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Телефон</h4>
+                                <p>+7 (3952) 123-456</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Режим работы</h4>
+                                <p>Пн-Сб: 9:00 - 20:00<br>Вс: 10:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <h3>Оставить заявку</h3>
+                    <div class="form-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                        <label>Имя</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="+7 (___) ___-__-__" required>
+                        <label>Телефон</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Расскажите о вашем проекте..." rows="4" required></textarea>
+                        <label>Сообщение</label>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        Отправить заявку
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">ДИВА КЕРАМИКА</span>
+                    </div>
+                    <p>Премиальная керамическая плитка в Иркутске с 2015 года</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#catalog">Каталог</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#gallery">Галерея</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#">Дизайн-проект</a></li>
+                        <li><a href="#">Замер помещения</a></li>
+                        <li><a href="#">Доставка</a></li>
+                        <li><a href="#">Укладка</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-social">
+                    <h4>Мы в соцсетях</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">VK</a>
+                        <a href="#" class="social-icon">TG</a>
+                        <a href="#" class="social-icon">IG</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Дива Керамика. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
